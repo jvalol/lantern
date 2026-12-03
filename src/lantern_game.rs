@@ -620,7 +620,7 @@ impl Game for LanternGame {
         }
 
         camera.position = self.player.eye();
-        camera.target = self.player.eye() + self.player.facing();
+        camera.look_along(self.player.facing());
         camera.fov_y = 75f32.to_radians();
     }
 
